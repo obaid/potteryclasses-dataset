@@ -1,48 +1,48 @@
 # Pottery Studios, Ceramics Classes & Paint-Your-Own-Pottery in the US and Canada — open dataset
 
-**920 pottery studios, ceramics shops and paint-your-own-pottery places** across 61 US states, Canadian provinces and territories (DC included), exported from the live directory **[PotteryClasses.fyi](https://potteryclasses.fyi)**. Free to download as CSV and GeoJSON under the [ODbL 1.0](LICENSE). Data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+**925 pottery studios, ceramics shops and paint-your-own-pottery places** across 61 US states, Canadian provinces and territories (DC included), exported from the live directory **[PotteryClasses.fyi](https://potteryclasses.fyi)**. Free to download as CSV and GeoJSON under the [ODbL 1.0](LICENSE). Data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
 
 - 🌐 Browse it on the site: **[potteryclasses.fyi](https://potteryclasses.fyi)**, with a page for every listing and a city page for every city with 3+ listings
-- 📄 [`potteryclasses.csv`](potteryclasses.csv): one row per place (920 rows)
+- 📄 [`potteryclasses.csv`](potteryclasses.csv): one row per place (925 rows)
 - 🗺️ [`potteryclasses.geojson`](potteryclasses.geojson): the same rows as GeoJSON points (WGS84)
-- 🔄 Snapshot date: 2026-12-21
+- 🔄 Snapshot date: 2026-12-28
 
 ## What's in it
 
-This dataset lists pottery and ceramics studios, pottery shops and paint-your-own-pottery studios in the United States (772 rows) and Canada (148 rows). Every row links to its page on [PotteryClasses.fyi](https://potteryclasses.fyi) (`listing_url`), its city page where one exists (`city_url`), and its source element on OpenStreetMap (`osm_url`).
+This dataset lists pottery and ceramics studios, pottery shops and paint-your-own-pottery studios in the United States (777 rows) and Canada (148 rows). Every row links to its page on [PotteryClasses.fyi](https://potteryclasses.fyi) (`listing_url`), its city page where one exists (`city_url`), and its source element on OpenStreetMap (`osm_url`).
 
 ### Categories
 
 | category | meaning | rows |
 |---|---|---|
-| `studio` | pottery / ceramics studio | 508 |
-| `shop` | pottery or ceramics shop | 336 |
+| `studio` | pottery / ceramics studio | 512 |
+| `shop` | pottery or ceramics shop | 337 |
 | `paint-your-own` | paint-your-own-pottery studio | 76 |
 
 ### Columns
 
 | column | description | non-empty rows |
 |---|---|---|
-| `id` | Stable identifier: the OpenStreetMap element (`node/123`, `way/123`, `relation/123`) | 920 |
-| `name` | Place name as tagged in OpenStreetMap | 920 |
-| `category` | Type of place (see categories below) | 920 |
-| `address` | Formatted street address, when tagged | 627 |
-| `street` | Street and house number, when tagged | 619 |
-| `postcode` | ZIP or postal code, when tagged | 465 |
-| `city` | City or town the listing is filed under on the site | 920 |
-| `state` | US state or Canadian province/territory | 920 |
-| `state_code` | Two-letter state/province code | 920 |
-| `country` | `US` or `CA` | 920 |
-| `lat` | Latitude (WGS84) | 920 |
-| `lon` | Longitude (WGS84) | 920 |
-| `website` | Website, when tagged | 382 |
-| `phone` | Phone number, when tagged | 281 |
-| `opening_hours` | Opening hours in OSM `opening_hours` syntax, when tagged | 227 |
-| `osm_type` | OSM element type | 920 |
-| `osm_id` | OSM element id | 920 |
-| `osm_url` | Link to the element on openstreetmap.org | 920 |
-| `listing_url` | The listing's page on the directory site | 920 |
-| `city_url` | The city page on the directory site (cities with 3+ listings have their own page) | 296 |
+| `id` | Stable identifier: the OpenStreetMap element (`node/123`, `way/123`, `relation/123`) | 925 |
+| `name` | Place name as tagged in OpenStreetMap | 925 |
+| `category` | Type of place (see categories below) | 925 |
+| `address` | Formatted street address, when tagged | 633 |
+| `street` | Street and house number, when tagged | 625 |
+| `postcode` | ZIP or postal code, when tagged | 470 |
+| `city` | City or town the listing is filed under on the site | 925 |
+| `state` | US state or Canadian province/territory | 925 |
+| `state_code` | Two-letter state/province code | 925 |
+| `country` | `US` or `CA` | 925 |
+| `lat` | Latitude (WGS84) | 925 |
+| `lon` | Longitude (WGS84) | 925 |
+| `website` | Website, when tagged | 388 |
+| `phone` | Phone number, when tagged | 283 |
+| `opening_hours` | Opening hours in OSM `opening_hours` syntax, when tagged | 231 |
+| `osm_type` | OSM element type | 925 |
+| `osm_id` | OSM element id | 925 |
+| `osm_url` | Link to the element on openstreetmap.org | 925 |
+| `listing_url` | The listing's page on the directory site | 925 |
+| `city_url` | The city page on the directory site (cities with 3+ listings have their own page) | 298 |
 
 Empty cells mean the tag isn't present in OpenStreetMap yet. Multi-value fields are semicolon-separated in the CSV and plain values in the GeoJSON.
 
@@ -50,7 +50,7 @@ Empty cells mean the tag isn't present in OpenStreetMap yet. Multi-value fields 
 
 - [New York, New York](https://potteryclasses.fyi/new-york/new-york/) (24 listings)
 - [Toronto, Ontario](https://potteryclasses.fyi/ontario/toronto/) (21 listings)
-- [San Francisco, California](https://potteryclasses.fyi/california/san-francisco/) (18 listings)
+- [San Francisco, California](https://potteryclasses.fyi/california/san-francisco/) (19 listings)
 - [Seattle, Washington](https://potteryclasses.fyi/washington/seattle/) (17 listings)
 - [Vancouver, British Columbia](https://potteryclasses.fyi/british-columbia/vancouver/) (11 listings)
 - [Ottawa, Ontario](https://potteryclasses.fyi/ontario/ottawa/) (8 listings)
@@ -90,7 +90,7 @@ We'd also appreciate a link to [PotteryClasses.fyi](https://potteryclasses.fyi).
 
 ## Citation
 
-> PotteryClasses.fyi (2026). *Pottery Studios, Ceramics Classes & Paint-Your-Own-Pottery in the US and Canada* [Data set]. Snapshot 2026-12-21. https://potteryclasses.fyi — https://github.com/obaid/potteryclasses-dataset. Data © OpenStreetMap contributors, ODbL 1.0.
+> PotteryClasses.fyi (2026). *Pottery Studios, Ceramics Classes & Paint-Your-Own-Pottery in the US and Canada* [Data set]. Snapshot 2026-12-28. https://potteryclasses.fyi — https://github.com/obaid/potteryclasses-dataset. Data © OpenStreetMap contributors, ODbL 1.0.
 
 ```bibtex
 @misc{potteryclasses_dataset_2026,
@@ -98,6 +98,6 @@ We'd also appreciate a link to [PotteryClasses.fyi](https://potteryclasses.fyi).
   author       = {PotteryClasses.fyi},
   year         = {2026},
   howpublished = {\url{https://github.com/obaid/potteryclasses-dataset}},
-  note         = {Snapshot 2026-12-21. Derived from OpenStreetMap, © OpenStreetMap contributors, ODbL 1.0. https://potteryclasses.fyi}
+  note         = {Snapshot 2026-12-28. Derived from OpenStreetMap, © OpenStreetMap contributors, ODbL 1.0. https://potteryclasses.fyi}
 }
 ```
